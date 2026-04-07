@@ -44,7 +44,7 @@ const Pricing = () => {
                                 <h3 className="text-xl font-bold">{plan.name}</h3>
                                 <div className="my-2">
                                     <span className="text-4xl font-bold">{plan.price}</span>
-                                    <span className="text-gray-300"> / {plan.credits} credits</span>
+                                    <span className="text-gray-300"> only</span>
                                 </div>
 
                                 <p className="text-gray-300 mb-6">{plan.description}</p>
